@@ -1,0 +1,1590 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kischener Advocacia | Direito Bancário e do Consumidor</title>
+    <meta name="description" content="Kischener Advocacia é referência em soluções jurídicas estratégicas em Direito Bancário e do Consumidor. Atendimento personalizado para revisão de contratos, superendividamento, cobranças abusivas, fraudes financeiras e mais.">
+    <meta name="keywords" content="advogado direito bancário, advogado consumidor, superendividamento, revisão de contrato bancário, cobrança abusiva banco, fraude financeira banco, negativação indevida, cartão consignado RMC RCC, advogada bancária">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0a2e42;
+            --primary-light: #123a50;
+            --primary-lighter: #1a4a62;
+            --secondary: #f5f0e6;
+            --secondary-dark: #e8dfd0;
+            --beige: #d4c4a8;
+            --gold: #9a7b5c;
+            --gold-light: #b8976f;
+            --gold-dark: #7a6248;
+            --white: #ffffff;
+            --text-dark: #1c2830;
+            --text-medium: #4a5568;
+            --text-light: #718096;
+            --accent: #c9a87c;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.7;
+            background-color: var(--white);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 600;
+            line-height: 1.2;
+            color: var(--primary);
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 16px 32px;
+            border-radius: 2px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 50%, var(--gold-dark) 100%);
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s;
+        }
+
+        .btn-primary:hover::before {
+            left: 100%;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(154, 123, 92, 0.35);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            border: 1.5px solid rgba(255,255,255,0.4);
+        }
+
+        .btn-secondary:hover {
+            background: var(--white);
+            color: var(--primary);
+            border-color: var(--white);
+        }
+
+        .section {
+            padding: 100px 0;
+            position: relative;
+        }
+
+        .section-title {
+            font-size: 42px;
+            text-align: center;
+            margin-bottom: 16px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold), var(--gold-light));
+            margin: 20px auto 0;
+        }
+
+        .section-subtitle {
+            font-size: 17px;
+            color: var(--text-medium);
+            text-align: center;
+            max-width: 640px;
+            margin: 0 auto 60px;
+            font-weight: 400;
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(20px);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(154, 123, 92, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        header.scrolled {
+            box-shadow: 0 4px 30px rgba(10, 46, 66, 0.08);
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+            letter-spacing: 0.5px;
+        }
+
+        .logo span {
+            color: var(--gold);
+            font-weight: 600;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        nav a {
+            font-size: 13px;
+            color: var(--text-medium);
+            text-decoration: none;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+            position: relative;
+            padding: 4px 0;
+            transition: color 0.3s;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--gold);
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .whatsapp-btn {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 20px;
+            background: linear-gradient(135deg, #25D366, #20b858);
+            color: var(--white);
+            border-radius: 2px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.25);
+        }
+
+        .whatsapp-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35);
+        }
+
+        .whatsapp-btn svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(145deg, var(--primary) 0%, var(--primary-light) 40%, var(--primary-lighter) 100%);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: 100px;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(ellipse at 20% 80%, rgba(154, 123, 92, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 20%, rgba(201, 168, 124, 0.06) 0%, transparent 40%);
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 80%;
+            height: 150%;
+            background: linear-gradient(180deg, transparent 0%, rgba(154, 123, 92, 0.03) 100%);
+            transform: rotate(-15deg);
+        }
+
+        .hero-decoration {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 150px;
+            background: linear-gradient(to top, var(--secondary), transparent);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 720px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            background: rgba(154, 123, 92, 0.15);
+            border: 1px solid rgba(201, 168, 124, 0.3);
+            border-radius: 2px;
+            font-size: 12px;
+            color: var(--accent);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 28px;
+            font-weight: 500;
+        }
+
+        .hero-badge svg {
+            width: 14px;
+            height: 14px;
+        }
+
+        .hero h1 {
+            font-size: 56px;
+            color: var(--white);
+            margin-bottom: 24px;
+            font-weight: 500;
+            line-height: 1.15;
+            letter-spacing: -0.5px;
+        }
+
+        .hero-subtitle {
+            font-size: 19px;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 36px;
+            line-height: 1.8;
+            font-weight: 300;
+        }
+
+        .hero-points {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-bottom: 44px;
+            padding-left: 4px;
+        }
+
+        .hero-point {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 16px;
+            font-weight: 400;
+        }
+
+        .hero-point svg {
+            width: 20px;
+            height: 20px;
+            color: var(--accent);
+            flex-shrink: 0;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        /* About Section */
+        .about {
+            background: var(--secondary);
+            position: relative;
+        }
+
+        .about::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--beige), transparent);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image-wrapper {
+            position: relative;
+            padding: 20px;
+        }
+
+        .about-image-main {
+            width: 100%;
+            height: 520px;
+            background: linear-gradient(145deg, var(--primary-light) 0%, var(--primary) 100%);
+            border-radius: 2px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-image-main::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border: 1px solid rgba(201, 168, 124, 0.2);
+            border-radius: 2px;
+        }
+
+        .about-image-main::after {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            right: 20px;
+            bottom: 20px;
+            border: 1px solid rgba(201, 168, 124, 0.1);
+            border-radius: 1px;
+        }
+
+        .about-icon {
+            width: 140px;
+            height: 140px;
+            position: relative;
+        }
+
+        .about-icon svg {
+            width: 100%;
+            height: 100%;
+            color: var(--accent);
+            opacity: 0.9;
+        }
+
+        .about-image-accent {
+            position: absolute;
+            bottom: -30px;
+            right: -20px;
+            width: 180px;
+            height: 180px;
+            background: var(--gold);
+            border-radius: 2px;
+            opacity: 0.15;
+            z-index: -1;
+        }
+
+        .about-content {
+            padding-left: 20px;
+        }
+
+        .about-content h2 {
+            font-size: 40px;
+            margin-bottom: 28px;
+            position: relative;
+        }
+
+        .about-content h2::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 2px;
+            background: linear-gradient(90deg, var(--gold), var(--gold-light));
+            margin-top: 20px;
+        }
+
+        .about-content p {
+            font-size: 16px;
+            color: var(--text-medium);
+            line-height: 1.9;
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        /* Partner Section */
+        .partner {
+            background: var(--white);
+        }
+
+        .partner-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.3fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .partner-image-wrapper {
+            position: relative;
+            padding: 20px;
+        }
+
+        .partner-image-main {
+            width: 100%;
+            height: 560px;
+            background: linear-gradient(155deg, var(--primary) 0%, var(--primary-light) 100%);
+            border-radius: 2px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .partner-image-main::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: 
+                radial-gradient(circle at 30% 70%, rgba(154, 123, 92, 0.1) 0%, transparent 50%);
+        }
+
+        .partner-avatar {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+
+        .partner-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+        }
+
+        .partner-content {
+            padding-right: 20px;
+        }
+
+        .partner-content h2 {
+            font-size: 40px;
+            margin-bottom: 8px;
+        }
+
+        .partner-title {
+            font-size: 15px;
+            color: var(--gold);
+            font-weight: 500;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 28px;
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        .partner-content p {
+            font-size: 16px;
+            color: var(--text-medium);
+            line-height: 1.9;
+            margin-bottom: 18px;
+        }
+
+        .partner-signature {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 28px;
+            font-style: italic;
+            color: var(--primary);
+            margin-top: 32px;
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .partner-signature::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 20px;
+            height: 1px;
+            background: var(--gold);
+        }
+
+        /* Areas Section */
+        .areas {
+            background: var(--white);
+        }
+
+        .areas-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .area-card {
+            background: var(--white);
+            border: 1px solid rgba(154, 123, 92, 0.12);
+            border-radius: 2px;
+            padding: 36px 28px;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+        }
+
+        .area-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--gold), var(--gold-light));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+
+        .area-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 50px rgba(10, 46, 66, 0.08);
+            border-color: rgba(154, 123, 92, 0.2);
+        }
+
+        .area-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .area-icon {
+            width: 52px;
+            height: 52px;
+            background: var(--secondary);
+            border-radius: 2px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 22px;
+            transition: all 0.3s ease;
+        }
+
+        .area-card:hover .area-icon {
+            background: var(--gold);
+        }
+
+        .area-icon svg {
+            width: 24px;
+            height: 24px;
+            color: var(--primary);
+            transition: color 0.3s ease;
+        }
+
+        .area-card:hover .area-icon svg {
+            color: var(--white);
+        }
+
+        .area-card h3 {
+            font-size: 16px;
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 500;
+            line-height: 1.5;
+            color: var(--text-dark);
+            transition: color 0.3s ease;
+        }
+
+        .area-card:hover h3 {
+            color: var(--primary);
+        }
+
+        /* Differentials Section */
+        .differentials {
+            background: linear-gradient(155deg, var(--primary) 0%, var(--primary-light) 50%, var(--primary-lighter) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .differentials::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(ellipse at 10% 90%, rgba(154, 123, 92, 0.12) 0%, transparent 40%),
+                radial-gradient(ellipse at 90% 10%, rgba(201, 168, 124, 0.08) 0%, transparent 40%);
+        }
+
+        .differentials .section-title,
+        .differentials .section-subtitle {
+            color: var(--white);
+            position: relative;
+            z-index: 1;
+        }
+
+        .differentials .section-subtitle {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .differentials .section-title::after {
+            background: linear-gradient(90deg, var(--accent), rgba(201, 168, 124, 0.5));
+        }
+
+        .differentials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .differential-card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 2px;
+            padding: 40px 32px;
+            text-align: center;
+            transition: all 0.4s ease;
+        }
+
+        .differential-card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            transform: translateY(-4px);
+            border-color: rgba(201, 168, 124, 0.2);
+        }
+
+        .differential-icon {
+            width: 56px;
+            height: 56px;
+            background: rgba(154, 123, 92, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 24px;
+            transition: all 0.3s ease;
+        }
+
+        .differential-card:hover .differential-icon {
+            background: var(--gold);
+            transform: scale(1.1);
+        }
+
+        .differential-icon svg {
+            width: 24px;
+            height: 24px;
+            color: var(--accent);
+            transition: color 0.3s ease;
+        }
+
+        .differential-card:hover .differential-icon svg {
+            color: var(--white);
+        }
+
+        .differential-card h3 {
+            font-size: 18px;
+            color: var(--white);
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 600;
+            margin-bottom: 14px;
+        }
+
+        .differential-card p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.7;
+            font-weight: 400;
+        }
+
+        /* Mission Section */
+        .mission {
+            background: var(--secondary);
+            position: relative;
+        }
+
+        .mission-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .mission-card {
+            background: var(--white);
+            border-radius: 2px;
+            padding: 48px 36px;
+            text-align: center;
+            transition: all 0.4s ease;
+            border: 1px solid transparent;
+        }
+
+        .mission-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 50px rgba(10, 46, 66, 0.1);
+            border-color: rgba(154, 123, 92, 0.15);
+        }
+
+        .mission-icon {
+            width: 72px;
+            height: 72px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 28px;
+        }
+
+        .mission-icon svg {
+            width: 30px;
+            height: 30px;
+            color: var(--white);
+        }
+
+        .mission-card h3 {
+            font-size: 22px;
+            margin-bottom: 18px;
+        }
+
+        .mission-card p {
+            font-size: 15px;
+            color: var(--text-medium);
+            line-height: 1.75;
+            font-weight: 400;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: var(--white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 80px;
+        }
+
+        .contact-info h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .contact-info > p {
+            font-size: 16px;
+            color: var(--text-medium);
+            margin-bottom: 40px;
+            line-height: 1.8;
+        }
+
+        .contact-items {
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+            margin-bottom: 36px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 18px;
+        }
+
+        .contact-icon {
+            width: 52px;
+            height: 52px;
+            background: var(--secondary);
+            border-radius: 2px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover .contact-icon {
+            background: var(--gold);
+        }
+
+        .contact-icon svg {
+            width: 20px;
+            height: 20px;
+            color: var(--primary);
+            transition: color 0.3s ease;
+        }
+
+        .contact-item:hover .contact-icon svg {
+            color: var(--white);
+        }
+
+        .contact-details h4 {
+            font-size: 13px;
+            color: var(--text-light);
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 6px;
+        }
+
+        .contact-details p {
+            font-size: 16px;
+            color: var(--primary);
+            font-weight: 500;
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        .contact-details a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .contact-details a:hover {
+            color: var(--gold);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 12px;
+        }
+
+        .social-link {
+            width: 48px;
+            height: 48px;
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 2px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .social-link:hover {
+            background: var(--gold);
+            transform: translateY(-3px);
+        }
+
+        .social-link svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        /* Form */
+        .contact-form {
+            background: var(--secondary);
+            border-radius: 2px;
+            padding: 48px;
+            position: relative;
+        }
+
+        .contact-form::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--gold), var(--gold-light));
+            border-radius: 2px 2px 0 0;
+        }
+
+        .contact-form h3 {
+            font-size: 26px;
+            margin-bottom: 32px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 22px;
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+            letter-spacing: 0.3px;
+        }
+
+        .form-group label span {
+            color: #c53030;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 1px solid rgba(154, 123, 92, 0.2);
+            border-radius: 2px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 15px;
+            color: var(--text-dark);
+            background: var(--white);
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(154, 123, 92, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 110px;
+        }
+
+        .form-group select {
+            cursor: pointer;
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23666' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 18px center;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 18px;
+            font-size: 14px;
+            margin-top: 8px;
+        }
+
+        .form-notice {
+            font-size: 13px;
+            color: var(--text-light);
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: var(--white);
+            padding: 50px 0;
+            text-align: center;
+            position: relative;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(154, 123, 92, 0.3), transparent);
+        }
+
+        footer p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.7);
+            letter-spacing: 0.5px;
+        }
+
+        .footer-logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--white);
+            margin-bottom: 12px;
+        }
+
+        .footer-logo span {
+            color: var(--accent);
+        }
+
+        /* Fixed WhatsApp */
+        .fixed-whatsapp {
+            position: fixed;
+            bottom: 32px;
+            right: 32px;
+            z-index: 999;
+        }
+
+        .fixed-whatsapp a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #25D366, #20b858);
+            border-radius: 50%;
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .fixed-whatsapp a:hover {
+            transform: scale(1.1);
+            box-shadow: 0 12px 35px rgba(37, 211, 102, 0.5);
+        }
+
+        .fixed-whatsapp svg {
+            width: 28px;
+            height: 28px;
+            color: var(--white);
+        }
+
+        /* Responsive */
+        @media (max-width: 1200px) {
+            .container {
+                padding: 0 32px;
+            }
+            
+            .areas-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .section {
+                padding: 80px 0;
+            }
+
+            .section-title {
+                font-size: 34px;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .about-grid,
+            .partner-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-content,
+            .partner-content {
+                padding: 0;
+            }
+
+            .differentials-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .mission-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 24px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .hero-subtitle {
+                font-size: 17px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .hero-buttons .btn {
+                width: 100%;
+            }
+
+            .about-image-main,
+            .partner-image-main {
+                height: 400px;
+            }
+
+            .areas-grid,
+            .differentials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form {
+                padding: 32px 24px;
+            }
+
+            .fixed-whatsapp a {
+                width: 54px;
+                height: 54px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate {
+            animation: fadeInUp 0.8s ease forwards;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo">Kischener <span>Advocacia</span></a>
+                <nav>
+                    <a href="#sobre_o_escritorio">O Escritório</a>
+                    <a href="#sobre_a_socia">A Sócia</a>
+                    <a href="#areas_de_atuacao">Áreas de Atuação</a>
+                    <a href="#contato">Contato</a>
+                </nav>
+                <a href="https://wa.me/5569992059966" class="whatsapp-btn" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    Atuação estratégica em Direito Bancário e do Consumidor
+                </div>
+                <h1>Soluções jurídicas estratégicas em Direito Bancário e do Consumidor</h1>
+                <p class="hero-subtitle">Atendimento personalizado para pessoas físicas e jurídicas, com foco em segurança jurídica, transparência e soluções eficazes.</p>
+                <div class="hero-points">
+                    <div class="hero-point">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        Especialização em Direito Bancário e do Consumidor
+                    </div>
+                    <div class="hero-point">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        Atendimento humano e individualizado
+                    </div>
+                    <div class="hero-point">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        Atuação estratégica com responsabilidade e eficiência
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/5569992059966" class="btn btn-primary" target="_blank">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        Falar no WhatsApp
+                    </a>
+                    <a href="#contato" class="btn btn-secondary">Solicitar atendimento</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-decoration"></div>
+    </section>
+
+    <section class="section about" id="sobre_o_escritorio">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="about-image-wrapper">
+                        <div class="about-image-main">
+                            <div class="about-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 9h.01M15 9h.01M9 13h.01M15 13h.01"/></svg>
+                            </div>
+                        </div>
+                        <div class="about-image-accent"></div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h2>Sobre o Escritório</h2>
+                    <p>O escritório Kischener Advocacia é referência em soluções jurídicas estratégicas, com atuação especializada em Direito Bancário e do Consumidor, oferecendo atendimento personalizado e soluções eficazes para pessoas físicas e jurídicas.</p>
+                    <p>Com mais de cinco anos de atuação, o escritório é composto por profissionais altamente capacitados, comprometidos em analisar cada caso de forma individualizada, buscando sempre a melhor alternativa jurídica para cada cliente, com responsabilidade, transparência e eficiência.</p>
+                    <p>O escritório se destaca por unir expertise jurídica e acolhimento humano, entendendo que por trás de cada processo existe uma história, desafios e a necessidade de soluções seguras e estratégicas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section partner" id="sobre_a_socia">
+        <div class="container">
+            <div class="partner-grid">
+                <div class="partner-image">
+                    <div class="partner-image-wrapper">
+                        <div class="partner-image-main">
+                            <div class="partner-avatar">
+                                <img src="img/lizzi.png" alt="Dra. Lizzi Kischener">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="partner-content">
+                    <h2>Dra. Lizzi Kischener</h2>
+                    <p class="partner-title">Sócia-proprietária</p>
+                    <p>Sócia proprietária do escritório Kischener Advocacia, Dra. Lizzi Kischener possui atuação focada em Direito Bancário e Direito do Consumidor, dedicando sua carreira à defesa dos direitos de clientes em conflitos envolvendo instituições financeiras e relações de consumo.</p>
+                    <p>Ao longo de sua trajetória, construiu uma atuação pautada na proximidade com o cliente, na análise cuidadosa de cada caso e na busca por soluções jurídicas seguras e eficazes.</p>
+                    <p>Seu trabalho é marcado pelo comprometimento, transparência e responsabilidade, sempre com o objetivo de garantir segurança jurídica e atendimento de excelência.</p>
+                    <p class="partner-signature">Dra. Lizzi Kischener</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section areas" id="areas_de_atuacao">
+        <div class="container">
+            <h2 class="section-title">Áreas de Atuação</h2>
+            <p class="section-subtitle">Especialidades jurídicas focadas na proteção dos seus direitos frente a instituições financeiras</p>
+            <div class="areas-grid">
+                <div class="area-card">
+                    <div class="area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <h3>Revisão e reestruturação de contratos bancários</h3>
+                </div>
+                <div class="area-card">
+                    <div class="area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <h3>Superendividamento e repactuação de dívidas</h3>
+                </div>
+                <div class="area-card">
+                    <div class="area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                    </div>
+                    <h3>Cobranças excessivas e descontos ilegais de bancos</h3>
+                </div>
+                <div class="area-card">
+                    <div class="area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                    </div>
+                    <h3>Cartões de crédito e cartão consignado (RMC/RCC)</h3>
+                </div>
+                <div class="area-card">
+                    <div class="area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Fraudes financeiras e responsabilidade bancária</h3>
+                </div>
+                <div class="area-card">
+                    <div class="area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                    </div>
+                    <h3>Cobranças abusivas e negativação indevida</h3>
+                </div>
+                <div class="area-card">
+                    <div class="area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <h3>Revisão de juros e encargos bancários</h3>
+                </div>
+                <div class="area-card">
+                    <div class="area-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+                    </div>
+                    <h3>Redução de dívidas e reestruturação financeira</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section differentials" id="diferenciais">
+        <div class="container">
+            <h2 class="section-title">Por que escolher a Kischener Advocacia</h2>
+            <p class="section-subtitle">Compromisso com a excelência e resultados efetivos para nossos clientes</p>
+            <div class="differentials-grid">
+                <div class="differential-card">
+                    <div class="differential-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                    </div>
+                    <h3>Atendimento próximo e humanizado</h3>
+                    <p>Tratamos cada cliente com atenção personalizada, entendendo suas necessidades e desafios específicos.</p>
+                </div>
+                <div class="differential-card">
+                    <div class="differential-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                    </div>
+                    <h3>Análise individualizada de cada caso</h3>
+                    <p>Cada situação é única. Desenvolvemos estratégias jurídicas personalizadas para garantir a melhor solução.</p>
+                </div>
+                <div class="differential-card">
+                    <div class="differential-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                    </div>
+                    <h3>Atuação especializada</h3>
+                    <p>Conhecimento profundo em conflitos bancários e consumeristas para defender seus direitos de forma eficaz.</p>
+                </div>
+                <div class="differential-card">
+                    <div class="differential-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+                    </div>
+                    <h3>Transparência na condução dos casos</h3>
+                    <p>Mantemos nossos clientes informados em cada etapa do processo, com clareza e honestidade.</p>
+                </div>
+                <div class="differential-card">
+                    <div class="differential-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Compromisso com soluções seguras</h3>
+                    <p>Atuamos com responsabilidade para oferecer jurídicas eficazes que protegem seus interesses.</p>
+                </div>
+                <div class="differential-card">
+                    <div class="differential-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <h3>Postura estratégica</h3>
+                    <p>Foco em resultado e proteção do cliente, buscando sempre a melhor alternativa jurídica.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section mission">
+        <div class="container">
+            <h2 class="section-title">Missão, Visão e Valores</h2>
+            <p class="section-subtitle">Os pilares que guiam nossa atuação jurídica</p>
+            <div class="mission-grid">
+                <div class="mission-card">
+                    <div class="mission-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <h3>Missão</h3>
+                    <p>Prestar serviços jurídicos com excelência, ética e responsabilidade, atuar de forma estratégica e transparente para oferecer soluções eficazes e seguras aos clientes, promovendo segurança jurídica, equilíbrio e estabilidade no longo prazo.</p>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                    </div>
+                    <h3>Visão</h3>
+                    <p>Ser referência nacional em soluções jurídicas, oferecer atendimento humano, estratégico e inovador, focar em proteger direitos, fortalecer a confiança dos clientes e contribuir para uma sociedade mais justa e consciente.</p>
+                </div>
+                <div class="mission-card">
+                    <div class="mission-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Valores</h3>
+                    <p>Atuação com ética, empatia e transparência, tratando cada caso com respeito, responsabilidade e compromisso com a justiça. Busca por soluções jurídicas seguras e estratégicas que promovam confiança, equilíbrio e tranquilidade aos clientes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section contact" id="contato">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Entre em contato</h2>
+                    <p>Estamos prontos para atender você. Tire suas dúvidas e solicite uma análise do seu caso.</p>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Endereço</h4>
+                                <p>Rua Barreto, nº 1865, Sala B, setor 03, Buriti/RO - CEP: 76.880-000</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Telefone/WhatsApp</h4>
+                                <p><a href="tel:+5569992059966">+55 (69) 9 9205-9966</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <div class="contact-details">
+                                <h4>E-mail</h4>
+                                <p><a href="mailto:adv.lizzikischener@hotmail.com">adv.lizzikischener@hotmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Instagram</h4>
+                                <p><a href="https://instagram.com/Kischener_Advocacia" target="_blank">@Kischener_Advocacia</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://wa.me/5569992059966" class="social-link" target="_blank" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </a>
+                        <a href="https://instagram.com/Kischener_Advocacia" class="social-link" target="_blank" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Solicite atendimento</h3>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="nome">Nome <span>*</span></label>
+                                <input type="text" id="nome" name="nome" required placeholder="Seu nome completo">
+                            </div>
+                            <div class="form-group">
+                                <label for="telefone">Telefone/WhatsApp <span>*</span></label>
+                                <input type="tel" id="telefone" name="telefone" required placeholder="(00) 00000-0000">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">E-mail</label>
+                                <input type="email" id="email" name="email" placeholder="seu@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="assunto">Assunto <span>*</span></label>
+                                <select id="assunto" name="assunto" required>
+                                    <option value="">Selecione o assunto</option>
+                                    <option value="Revisão de contrato bancário">Revisão de contrato bancário</option>
+                                    <option value="Superendividamento">Superendividamento</option>
+                                    <option value="Cobranças abusivas">Cobranças abusivas</option>
+                                    <option value="Fraude financeira">Fraude financeira</option>
+                                    <option value="Negativação indevida">Negativação indevida</option>
+                                    <option value="Outro">Outro</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Conte brevemente seu caso <span>*</span></label>
+                            <textarea id="mensagem" name="mensagem" required placeholder="Descreva sua situação..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary form-submit">Quero falar com a equipe</button>
+                        <p class="form-notice">Ao enviar seus dados, você concorda com o uso das informações para contato e atendimento.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p class="footer-logo">Kischener <span>Advocacia</span></p>
+            <p>Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <div class="fixed-whatsapp">
+        <a href="https://wa.me/5569992059966" target="_blank" aria-label="Chamar no WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+    </div>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const nome = document.getElementById('nome').value;
+            const telefone = document.getElementById('telefone').value;
+            const email = document.getElementById('email').value;
+            const assunto = document.getElementById('assunto').value;
+            const mensagem = document.getElementById('mensagem').value;
+            
+            const texto = `*Novo contato do site*\n\n*Nome:* ${nome}\n*Telefone:* ${telefone}\n*Email:* ${email || 'Não informado'}\n*Assunto:* ${assunto}\n*Mensagem:* ${mensagem}`;
+            
+            const url = `https://wa.me/5569992059966?text=${encodeURIComponent(texto)}`;
+            window.open(url, '_blank');
+        });
+
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
